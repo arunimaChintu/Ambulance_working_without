@@ -1,27 +1,23 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
-
 buildscript {
-    
     repositories {
-        google()
-        jcenter()
+        google() // Google's Maven repository
+        mavenCentral() // Maven Central repository
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:3.3.1'
-        classpath 'com.google.gms:google-services:4.0.1'
+        // Use a recent stable version of the Android Gradle Plugin
+        classpath 'com.android.tools.build:gradle:8.11.0' // Or the latest stable version
 
-        // NOTE: Do not place your application dependencies here; they belong
-        // in the individual module build.gradle files
+        // Use a recent stable version of the Google Services Plugin
+        // Check the official documentation for the latest version
+        // https://developers.google.com/android/guides/google-services-plugin
+        classpath 'com.google.gms:google-services:4.4.1' // Or the latest stable version
     }
 }
 
+// Ensure google() and mavenCentral() are also in allprojects for project dependencies
 allprojects {
     repositories {
         google()
-        jcenter()
+        mavenCentral()
     }
-}
-
-task clean(type: Delete) {
-    delete rootProject.buildDir
 }

@@ -4,9 +4,9 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context="sachdeva.saksham.medrescue.DriverLoginActivity"
+    tools:context="saksham.medrescue.saksham.CustomerLoginActivity"
     android:orientation="vertical"
-    android:background="#80ced6"
+    android:background="#87CEEB"
     >
 
     <EditText

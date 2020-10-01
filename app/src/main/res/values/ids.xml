@@ -3,4 +3,9 @@
     <item name="customerName" type="id" />
     <item name="customerPhone" type="id" />
     <item name="customerDestination" type="id" />
+    <item name="place_autocomplete_fragment" type="id" />
+    <item name="tvName" type="id" />
+    <item name="tvPhone" type="id" />
+    <item name="tvVehicle" type="id" />
+    <item name="tvRatingBar" type="id" />
 </resources>

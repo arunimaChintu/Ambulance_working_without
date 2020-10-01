@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="primary_dark_material_light">#3F51B5</color>
+    <!-- Other colors -->
     <color name="colorPrimary">#3F51B5</color>
     <color name="colorPrimaryDark">#303F9F</color>
     <color name="colorAccent">#FF4081</color>
@@ -8,4 +10,12 @@
     <color name="transparent">#00000000</color>
     <color name="gradStart">#19AA8B</color>
     <color name="gradStop">#23A7D8</color>
+        <!-- Your other colors -->
+    <color name="place_autocomplete_prediction_primary_text">#DE000000</color> <!-- Example: 87% black, common for primary text -->
+    <color name="my_custom_text_color">#212121</color>
+
+    <string name="my_string">Hello</string>
+
+
+    <!-- <color name="my_custom_text_color">#FF0000</color> -->
 </resources>

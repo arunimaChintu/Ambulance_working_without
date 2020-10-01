@@ -10,4 +10,9 @@
         <item name="colorAccent">@color/colorAccent</item>
     </style>
 
+    <style name="MyTextViewStyle" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">@color/place_autocomplete_prediction_primary_text</item>
+        <!-- Add other attributes here -->
+    </style>
+
 </resources>
