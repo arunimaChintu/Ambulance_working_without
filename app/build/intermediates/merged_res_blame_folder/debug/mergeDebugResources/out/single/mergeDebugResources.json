@@ -1,0 +1,242 @@
+[
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_dialog_rating.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/dialog_rating.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxhdpi_ic_pickup.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxhdpi/ic_pickup.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_patient.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/patient.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxxhdpi_ic_pickup.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxxhdpi/ic_pickup.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xhdpi_ic_pickup.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xhdpi/ic_pickup.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_driver_map.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_driver_map.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-anydpi-v26_ic_pickup.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-anydpi-v26/ic_pickup.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_history.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_customer_login.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_customer_login.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_available_drivers_bottomsheet.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/available_drivers_bottomsheet.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xhdpi_ic_pickup_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xhdpi/ic_pickup_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-pngs-36:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_amb.jpg.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/amb.jpg"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_ic_add_alert_black_24dp.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/ic_add_alert_black_24dp.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_customer_signup.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_customer_signup.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_reset_password.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_reset_password.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_item_history.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/item_history.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_driver_setting.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_driver_setting.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_customer_settings.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_customer_settings.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ic_pickup_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ic_pickup_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_my_new_layout.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/my_new_layout.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_ic_local_hospital_black_24dp.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/ic_local_hospital_black_24dp.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_welcome_.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_welcome_.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-mdpi_ic_pickup_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-mdpi/ic_pickup_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ambulance.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ambulance.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-mdpi_ic_pickup.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-mdpi/ic_pickup.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_driver_login.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_driver_login.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_history_single.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_history_single.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_grad_bg.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/grad_bg.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_rating.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "sachdeva.saksham.medrescue.app-debug-41:/layout_activity_customer_map.xml.flat",
+        "source": "sachdeva.saksham.medrescue.app-main-43:/layout/activity_customer_map.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_amb2.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/amb2.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_item_driver.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/item_driver.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-hdpi_ic_pickup.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-hdpi/ic_pickup.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_maps2.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_maps2.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-anydpi-v26_ic_pickup_round.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-anydpi-v26/ic_pickup_round.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_customer_map.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_customer_map.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxhdpi_ic_pickup_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxhdpi/ic_pickup_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_activity_driver_signup.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/activity_driver_signup.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/layout_layout.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/layout/layout.xml"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xxxhdpi_ic_pickup_round.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xxxhdpi/ic_pickup_round.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-debug-41:/drawable_ic_edit_location_black_24dp.xml.flat",
+        "source": "/Users/arunimadutta/.gradle/daemon/9.0-milestone-1/sachdeva.saksham.medrescue.app-main-43:/drawable/ic_edit_location_black_24dp.xml"
+    }
+]
