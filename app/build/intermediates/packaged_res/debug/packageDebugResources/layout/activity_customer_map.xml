@@ -25,6 +25,52 @@
             android:orientation="vertical"
             android:padding="10dp">
 
+            <LinearLayout
+                android:id="@+id/buttons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp">
+
+                <Button
+                    android:id="@+id/logout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="2dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginRight="4dp"
+                    android:layout_weight="1"
+                    android:background="#FF3B3B"
+                    android:padding="6dp"
+                    android:text="Logout"
+                    android:textColor="@android:color/white" />
+
+                <Button
+                    android:id="@+id/history"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginRight="4dp"
+                    android:layout_weight="1"
+                    android:background="#FF3B3B"
+                    android:padding="6dp"
+                    android:text="History"
+                    android:textColor="@android:color/white" />
+
+                <Button
+                    android:id="@+id/settings"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginRight="2dp"
+                    android:layout_weight="1"
+                    android:background="#FF3B3B"
+                    android:padding="6dp"
+                    android:text="Profile"
+                    android:textColor="@android:color/white" />
+            </LinearLayout>
+
             <EditText
                 android:id="@+id/fromLocation"
                 android:layout_width="match_parent"
@@ -75,51 +121,6 @@
         android:paddingTop="72dp"
         android:layout_gravity="top">
 
-        <LinearLayout
-            android:id="@+id/buttons"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingLeft="8dp"
-            android:paddingRight="8dp">
-
-            <Button
-                android:id="@+id/logout"
-                android:layout_weight="1"
-                android:layout_width="0dp"
-                android:padding="6dp"
-                android:layout_marginRight="4dp"
-                android:layout_marginLeft="2dp"
-                android:layout_marginTop="2dp"
-                android:layout_height="wrap_content"
-                android:background="#FF3B3B"
-                android:text="Logout"
-                android:textColor="@android:color/white"/>
-
-            <Button
-                android:id="@+id/history"
-                android:layout_weight="1"
-                android:layout_width="0dp"
-                android:layout_marginRight="4dp"
-                android:layout_marginTop="2dp"
-                android:padding="6dp"
-                android:layout_height="wrap_content"
-                android:background="#FF3B3B"
-                android:text="History"
-                android:textColor="@android:color/white"/>
-
-            <Button
-                android:id="@+id/settings"
-                android:layout_weight="1"
-                android:layout_width="0dp"
-                android:layout_marginRight="2dp"
-                android:layout_marginTop="2dp"
-                android:padding="6dp"
-                android:layout_height="wrap_content"
-                android:background="#FF3B3B"
-                android:text="Profile"
-                android:textColor="@android:color/white"/>
-        </LinearLayout>
     </RelativeLayout>
 
     <!-- Driver Info (small horizontal bar) — visibility toggled by Java (id = driverInfo) -->

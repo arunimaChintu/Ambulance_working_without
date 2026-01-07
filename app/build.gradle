@@ -11,7 +11,7 @@ android {
     // Add the namespace declaration here
     namespace "sachdeva.saksham.medrescue" // Use your actual package name
 
-    compileSdk 34 // Or your desired compile SDK version
+    compileSdk 36 // Or your desired compile SDK version
 
     defaultConfig {
         applicationId "sachdeva.saksham.medrescue"
@@ -69,6 +69,9 @@ dependencies {
 
     // ... other dependencies
     implementation 'com.google.android.libraries.places:places:3.4.0'
+    implementation 'androidx.credentials:credentials:1.5.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.5.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
     // ... other dependencies
 
     testImplementation 'junit:junit:4.13.2'

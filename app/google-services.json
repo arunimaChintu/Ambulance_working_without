@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "680445576396",
+    "firebase_url": "https://ambulance-11ff8-default-rtdb.firebaseio.com",
+    "project_id": "ambulance-11ff8",
+    "storage_bucket": "ambulance-11ff8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680445576396:android:dae244d4db3e3f926f6e69",
+        "android_client_info": {
+          "package_name": "sachdeva.saksham.medrescue"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "680445576396-hvoe9kb9b3c48v9dftef73omhjcd0ga6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUyU_ul2nAoR0AOvbv4IRn_b3BAN6gxyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "680445576396-hvoe9kb9b3c48v9dftef73omhjcd0ga6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680445576396:android:838af50b9bb688906f6e69",
+        "android_client_info": {
+          "package_name": "saksham.medrescue.saksham"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "680445576396-sil6c4t5uq689s72cnqj9n3qpmndh2sv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "saksham.medrescue.saksham",
+            "certificate_hash": "99a18e025b2727138e8e589b5ca9164f44f6580a"
+          }
+        },
+        {
+          "client_id": "680445576396-hvoe9kb9b3c48v9dftef73omhjcd0ga6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUyU_ul2nAoR0AOvbv4IRn_b3BAN6gxyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "680445576396-hvoe9kb9b3c48v9dftef73omhjcd0ga6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
