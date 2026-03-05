@@ -5,3 +5,4 @@ app/build/
 *.hprof
 *.apk
 local.properties
+.idea/
