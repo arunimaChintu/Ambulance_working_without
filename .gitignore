@@ -1,1 +1,7 @@
 *.hprof
+.gradle/
+build/
+app/build/
+*.hprof
+*.apk
+local.properties
